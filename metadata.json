@@ -1,0 +1,6 @@
+{
+  "name": "Video Editor Portfolio",
+  "description": "A high-retention video editor portfolio with interactive quoting, work samples, and direct WhatsApp client acquisition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
